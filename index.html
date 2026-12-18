@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F5F5F2">
+
+  <!-- SEO -->
+  <title>Fé e Estilo | Cabeleireiro Masculino em Ribeirão Pires – SP</title>
+  <meta name="description" content="Cortes masculinos e barba com cuidado, personalidade e atenção aos detalhes. Fé e Estilo — cabeleireiro masculino em Ribeirão Pires – SP.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fe-e-estilo.github.io/">
+
+  <!-- Open Graph / compartilhamento (ajuste og:url e adicione uma og:image após publicar — ver README) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fé e Estilo | Cabeleireiro Masculino em Ribeirão Pires – SP">
+  <meta property="og:description" content="Cortes masculinos e barba com cuidado, personalidade e atenção aos detalhes.">
+  <meta property="og:url" content="https://fe-e-estilo.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Ícones do navegador -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <!-- Tipografia: Playfair Display (títulos) e DM Sans (textos e menus) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============================================================
+       CABEÇALHO FIXO — logotipo tipográfico + navegação
+       ============================================================ -->
+  <header class="cabecalho" role="banner">
+    <div class="container cabecalho__inner">
+      <a href="#inicio" class="logo" aria-label="Fé e Estilo — voltar ao início">
+        <span class="logo__nome">Fé e Estilo</span>
+        <span class="logo__desc">Cabeleireiro Masculino</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <button class="nav__toggle" id="btn-menu" type="button"
+                aria-expanded="false" aria-controls="menu"
+                aria-label="Abrir menu de navegação">
+          <span class="barra"></span>
+          <span class="barra"></span>
+          <span class="barra"></span>
+        </button>
+
+        <ul class="nav__lista" id="menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============================================================
+         HERO — apresentação inicial
+         ▸ COMO ADICIONAR A FOTO PRINCIPAL:
+           Substitua todo o bloco <div class="ph ph--hero" ...> por:
+           <img src="assets/images/foto-principal.jpg"
+                alt="Corte masculino realizado no Fé e Estilo"
+                class="slot-img slot-img--hero" loading="eager">
+         ============================================================ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero__grid">
+
+        <div class="hero__texto">
+          <p class="overline reveal">Cabelo &amp; Barba · Ribeirão Pires – SP</p>
+          <h1 id="hero-titulo" class="hero__titulo reveal">
+            Seu estilo.<br>
+            <span class="hero__titulo-acento">Sua identidade.</span>
+          </h1>
+          <p class="hero__subtitulo reveal">
+            Cortes masculinos e barba com cuidado, personalidade e atenção aos detalhes.
+          </p>
+          <div class="hero__acoes reveal">
+            <a href="#servicos" class="btn btn--primario">Conhecer os serviços</a>
+            <a href="#galeria" class="btn btn--outline">Ver galeria</a>
+          </div>
+        </div>
+
+        <div class="hero__foto reveal">
+          <div class="ph ph--hero" role="img"
+               aria-label="Espaço reservado para a fotografia principal do Fé e Estilo">
+            <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+              <circle cx="12" cy="13" r="4.2"/>
+            </svg>
+            <span class="ph__label">Espaço para a foto principal</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SOBRE — apresentação do estabelecimento
+         ▸ FOTO DO PROFISSIONAL: substitua o <div class="ph ph--retrato" ...>
+           por <img src="assets/images/profissional.jpg" alt="..." class="slot-img slot-img--retrato" loading="lazy">
+         ============================================================ -->
+    <section id="sobre" class="sobre" aria-labelledby="sobre-titulo">
+      <div class="container sobre__grid">
+
+        <div class="sobre__foto reveal">
+          <div class="ph ph--retrato" role="img"
+               aria-label="Espaço reservado para a fotografia do profissional ou do estabelecimento">
+            <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+              <circle cx="12" cy="13" r="4.2"/>
+            </svg>
+            <span class="ph__label">Foto do profissional</span>
+          </div>
+        </div>
+
+        <div class="sobre__conteudo">
+          <p class="eyebrow reveal">Sobre nós</p>
+          <h2 id="sobre-titulo" class="secao-titulo reveal">Um corte à altura de quem você é.</h2>
+          <p class="secao-texto reveal">
+            No Fé e Estilo, acreditamos que um bom corte vai além da aparência: ele expressa
+            quem você é. Por isso, unimos técnica, atenção aos detalhes e um atendimento sem
+            pressa, para entregar um resultado que combina com o seu estilo e a sua rotina.
+          </p>
+          <p class="secao-texto reveal">
+            Dos cortes clássicos às linhas mais contemporâneas, cada atendimento é conduzido
+            com escuta, precisão e cuidado — para que você saia confiante, sentindo que cada
+            detalhe foi pensado.
+          </p>
+          <ul class="sobre__lista reveal">
+            <li>
+              <span class="marcador" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                     stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              Precisão do começo ao fim
+            </li>
+            <li>
+              <span class="marcador" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                     stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              Corte alinhado ao seu estilo pessoal
+            </li>
+            <li>
+              <span class="marcador" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                     stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              Atenção aos detalhes e ao acabamento
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVIÇOS — dois serviços principais
+         ▸ FOTOS DOS SERVIÇOS: troque os blocos .ph--servico por
+           <img src="assets/images/corte.jpg" alt="..." class="servico-card__img" loading="lazy">
+         ▸ PREÇOS: informe valores somente quando definidos pelo proprietário.
+         ============================================================ -->
+    <section id="servicos" class="servicos" aria-labelledby="servicos-titulo">
+      <div class="container">
+        <div class="servicos__cabeca">
+          <p class="eyebrow reveal">Serviços</p>
+          <h2 id="servicos-titulo" class="secao-titulo reveal">Dois cuidados essenciais.</h2>
+          <p class="secao-intro reveal">
+            Trabalho feito com mão firme, produto certo e olhar atento ao que combina com você.
+          </p>
+        </div>
+
+        <div class="servicos__grid">
+
+          <article class="servico-card reveal">
+            <div class="servico-card__foto">
+              <div class="ph ph--servico" role="img"
+                   aria-label="Espaço reservado para a fotografia do serviço de corte masculino">
+                <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="6" cy="6" r="3"/>
+                  <circle cx="6" cy="18" r="3"/>
+                  <path d="M8.12 8.12 20 20"/>
+                  <path d="M8.12 15.88 20 4"/>
+                </svg>
+                <span class="ph__label">Foto do corte</span>
+              </div>
+            </div>
+            <div class="servico-card__corpo">
+              <h3 class="servico-card__titulo">Cortes masculinos</h3>
+              <p class="servico-card__desc">
+                Do clássico ao moderno, o corte é planejado para o formato do rosto, o caimento
+                natural do cabelo e a sua rotina. Acabamento limpo, contorno definido e precisão
+                em cada etapa.
+              </p>
+              <p class="servico-card__valor">Valor sob consulta</p>
+            </div>
+          </article>
+
+          <article class="servico-card reveal">
+            <div class="servico-card__foto">
+              <div class="ph ph--servico" role="img"
+                   aria-label="Espaço reservado para a fotografia do serviço de barba">
+                <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 11h10l-1.4 3.4H8.4L7 11Z"/>
+                  <path d="M10.4 14.4v6.1a1.6 1.6 0 0 0 3.2 0v-6.1"/>
+                  <circle cx="12" cy="11" r=".9" fill="currentColor" stroke="none"/>
+                </svg>
+                <span class="ph__label">Foto da barba</span>
+              </div>
+            </div>
+            <div class="servico-card__corpo">
+              <h3 class="servico-card__titulo">Barba</h3>
+              <p class="servico-card__desc">
+                Contorno definido, traço firme e cuidado com a pele. Da barba por fazer ao desenho
+                mais preciso, o acabamento valoriza os seus traços naturais e deixa o visual alinhado.
+              </p>
+              <p class="servico-card__valor">Valor sob consulta</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GALERIA — grade preparada para as fotografias dos trabalhos
+         ▸ COMO ADICIONAR FOTOS: copie este modelo quantas vezes quiser e
+           cole DENTRO de <div class="galeria__grid">, substituindo os
+           espaços reservados atuais:
+             <figure class="galeria__item">
+               <img src="assets/images/trabalho-01.jpg"
+                    alt="Corte masculino realizado no Fé e Estilo"
+                    loading="lazy">
+             </figure>
+           A ampliação ao clicar passa a funcionar automaticamente.
+         ============================================================ -->
+    <section id="galeria" class="galeria" aria-labelledby="galeria-titulo">
+      <div class="container">
+        <div class="galeria__cabeca">
+          <p class="eyebrow reveal">Galeria</p>
+          <h2 id="galeria-titulo" class="secao-titulo reveal">Trabalhos recentes.</h2>
+          <p class="galeria__nota reveal">
+            As fotografias dos atendimentos serão publicadas aqui em breve — acompanhe também o
+            <a href="https://www.instagram.com/pietro_pavarini/" target="_blank" rel="noopener">Instagram oficial</a>.
+          </p>
+        </div>
+
+        <div class="galeria__grid reveal">
+          <!-- Espaço 01 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 01">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+          <!-- Espaço 02 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 02">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+          <!-- Espaço 03 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 03">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+          <!-- Espaço 04 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 04">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+          <!-- Espaço 05 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 05">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+          <!-- Espaço 06 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 06">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+          <!-- Espaço 07 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 07">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+          <!-- Espaço 08 -->
+          <figure class="galeria__item">
+            <div class="ph ph--galeria" role="img" aria-label="Espaço reservado para fotografia de trabalho 08">
+              <svg class="ph__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-3-3Z"/>
+                <circle cx="12" cy="13" r="4.2"/>
+              </svg>
+              <span class="ph__label">Espaço reservado</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LOCALIZAÇÃO
+         ▸ ENDEREÇO aparece abaixo e no rodapé. Para alterar tudo de uma
+           vez, pesquise "Miguel Prisco" no editor (Ctrl+F / Cmd+F).
+         ============================================================ -->
+    <section id="localizacao" class="localizacao" aria-labelledby="localizacao-titulo">
+      <div class="container localizacao__grid">
+
+        <div class="localizacao__info reveal">
+          <p class="eyebrow">Localização</p>
+          <h2 id="localizacao-titulo" class="secao-titulo">Anote aí: será um prazer te receber.</h2>
+          <address class="localizacao__endereco">
+            <span class="localizacao__linha localizacao__linha--principal">
+              <svg class="ico-min" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Rua Miguel Prisco, nº 770
+            </span>
+            <span class="localizacao__linha">Ribeirão Pires – SP</span>
+          </address>
+          <div class="localizacao__acoes">
+            <a class="btn btn--primario btn--pequeno"
+               href="https://www.google.com/maps/search/?api=1&query=Rua%20Miguel%20Prisco%2C%20n%C2%BA%20770%2C%20Ribeir%C3%A3o%20Pires%20-%20SP"
+               target="_blank" rel="noopener">
+              Abrir no Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="localizacao__mapa reveal">
+          <iframe
+            title="Mapa — Rua Miguel Prisco, nº 770, Ribeirão Pires – SP"
+            src="https://www.google.com/maps?q=Rua%20Miguel%20Prisco%2C%20n%C2%BA%20770%2C%20Ribeir%C3%A3o%20Pires%20-%20SP&z=15&output=embed"
+            loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTATO
+         ▸ WHATSAPP: prepare o número em js/script.js (objeto SITE_CONFIG).
+         ▸ INSTAGRAM: altere o link abaixo e no rodapé (busque "instagram.com").
+         ============================================================ -->
+    <section id="contato" class="contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <p class="eyebrow reveal">Contato</p>
+        <h2 id="contato-titulo" class="contato__cta reveal">Seu próximo visual começa aqui.</h2>
+        <p class="contato__apoio reveal">
+          Chame no Instagram para tirar dúvidas, saber valores e conversar sobre o seu próximo
+          corte ou barba.
+        </p>
+        <div class="contato__acoes reveal">
+          <a class="btn btn--primario" href="https://www.instagram.com/pietro_pavarini/"
+             target="_blank" rel="noopener" aria-label="Seguir o Fé e Estilo no Instagram">
+            <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4.2"/>
+              <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            Seguir no Instagram
+          </a>
+          <a class="btn btn--outline" id="btn-whatsapp" href="#" target="_blank" rel="noopener"
+             aria-label="Falar no WhatsApp (canal em preparação)">
+            <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.6A8.4 8.4 0 1 1 21 11.5Z"/>
+              <circle cx="8.5" cy="12" r=".9" fill="currentColor" stroke="none"/>
+              <circle cx="12" cy="12" r=".9" fill="currentColor" stroke="none"/>
+              <circle cx="15.5" cy="12" r=".9" fill="currentColor" stroke="none"/>
+            </svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+        <p class="contato__aviso" id="aviso-whatsapp" hidden>
+          Estamos preparando o atendimento pelo WhatsApp — enquanto isso, será um prazer falar
+          com você no Instagram.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       RODAPÉ
+       ▸ O ano abaixo é atualizado automaticamente pelo JavaScript.
+       ============================================================ -->
+  <footer class="rodape" role="contentinfo">
+    <div class="container rodape__grid">
+      <div class="rodape__marca">
+        <span class="logo__nome logo__nome--invert">Fé e Estilo</span>
+        <p>Cabeleireiro masculino — corte e barba em Ribeirão Pires – SP.</p>
+      </div>
+
+      <div class="rodape__col">
+        <h3 class="rodape__titulo">Endereço</h3>
+        <address class="rodape__endereco">
+          Rua Miguel Prisco, nº 770<br>
+          Ribeirão Pires – SP
+        </address>
+      </div>
+
+      <div class="rodape__col">
+        <h3 class="rodape__titulo">Instagram</h3>
+        <a class="rodape__link" href="https://www.instagram.com/pietro_pavarini/"
+           target="_blank" rel="noopener">
+          Seguir @pietro_pavarini
+          <svg class="ico-min" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/>
+            <path d="M8 7h9v9"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container rodape__base">
+      <p>© <span id="ano">2026</span> Fé e Estilo. Todos os direitos reservados.</p>
+      <p>Corte &amp; Barba · Ribeirão Pires – SP</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante: voltar ao topo -->
+  <button class="btn-topo" id="btn-topo" type="button" aria-label="Voltar ao topo" tabindex="-1">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"/>
+      <path d="m5 12 7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- Recado na tela (usado pela galeria e pelo WhatsApp não configurado) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Ampliador de fotos da galeria (funciona automaticamente quando houver imagens) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Ampliar fotografia" aria-hidden="true">
+    <button class="lightbox__btn lightbox__fechar" id="lb-fechar" type="button" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+           stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__anterior" id="lb-anterior" type="button" aria-label="Foto anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+    </button>
+    <figure class="lightbox__figura">
+      <img id="lb-imagem" src="" alt="">
+    </figure>
+    <button class="lightbox__btn lightbox__proximo" id="lb-proximo" type="button" aria-label="Próxima foto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </button>
+    <p class="lightbox__contador" aria-live="polite">
+      <span id="lb-atual">1</span>&nbsp;/&nbsp;<span id="lb-total">1</span>
+    </p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
