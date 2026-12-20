@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- Favicon oficial do Fé e Estilo: monograma tipográfico em serifa itálica -->
-  <rect width="512" height="512" rx="120" fill="#171717"/>
-  <text x="256" y="320" text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="268" font-weight="700" font-style="italic"
-        fill="#F5F5F2">Fé</text>
-</svg>
